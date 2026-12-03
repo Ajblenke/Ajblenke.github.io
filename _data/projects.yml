@@ -1,4 +1,5 @@
 # Projects listed on the homepage, in display order.
+# Set featured: false to hide a project without deleting it.
 - name: Tracking US Foreign Aid
   url: /projects/foreign-aid/
   external: false
@@ -15,6 +16,7 @@
     missions. Internal, so no link.
 
 - name: Obsidian Daily Dashboard
+  featured: false
   url: https://github.com/Ajblenke/obsidian-daily-dashboard
   external: true
   description: >-
@@ -22,6 +24,7 @@
     Claude Code token usage, and a todo list in one view.
 
 - name: Pixel-Mosaic
+  featured: false
   url: https://github.com/Skipper2197/Pixel-Mosaic
   external: true
   description: >-
@@ -29,6 +32,7 @@
     k-d tree. Runs locally or on William & Mary's SciClone HPC cluster.
 
 - name: Chimney Tops Fire Burn Severity
+  featured: false
   url: https://storymaps.arcgis.com/stories/c9817f87dfc748f597ea6de957a67ce8
   external: true
   description: >-

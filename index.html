@@ -10,6 +10,11 @@ layout: default
         Federal Services.
     </p>
     <p>
+        I'm working toward AI safety and governance through evaluation. I'm
+        most interested in how AI affects the people who use it day to day,
+        and in building the infrastructure to measure and manage that impact.
+    </p>
+    <p>
         I grew up in a Foreign Service family and speak English and Arabic.
         Outside of class I play club soccer at William &amp; Mary.
     </p>
@@ -28,7 +33,7 @@ layout: default
 <section>
     <h2>Projects</h2>
     <ul class="projects">
-        {% for project in site.data.projects %}
+        {% for project in site.data.projects %}{% if project.featured == false %}{% continue %}{% endif %}
         <li>
             {% if project.url %}<a href="{% if project.external %}{{ project.url }}{% else %}{{ project.url | relative_url }}{% endif %}">{{ project.name }}</a>{% else %}<span class="name">{{ project.name }}</span>{% endif %}
             <p>{{ project.description }}</p>
