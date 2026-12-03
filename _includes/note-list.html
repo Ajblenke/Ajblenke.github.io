@@ -1,0 +1,8 @@
+<ul class="plain entry-list">
+    {% for note in include.notes %}
+    <li>
+        <a href="{{ note.url | relative_url }}">{{ note.title }}</a>{% if note.place %} <span class="muted">&middot; {{ note.place }}</span>{% endif %}
+        <time class="muted" datetime="{{ note.date | date_to_xmlschema }}">{{ note.date | date: "%b %Y" }}</time>
+    </li>
+    {% endfor %}
+</ul>

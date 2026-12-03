@@ -5,18 +5,32 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
     <meta name="description" content="{{ page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | strip | truncate: 160 }}">
+    <link rel="preload" href="{{ '/assets/fonts/source-serif-4-latin-opsz-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
     {% feed_meta %}
 </head>
 <body>
     <div class="container">
-        {% unless page.url == "/" %}
-        <nav class="site-nav"><a href="{{ '/' | relative_url }}">&larr; Joseph Blenke</a></nav>
-        {% endunless %}
+        <header class="masthead">
+            {% if page.url == "/" %}
+            <h1 class="site-name">Joseph Blenke</h1>
+            {% else %}
+            <a class="site-name" href="{{ '/' | relative_url }}">Joseph Blenke</a>
+            {% endif %}
+            <nav>
+                {% if site.posts.size > 0 %}<a href="{{ '/blog/' | relative_url }}"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Writing</a>{% endif %}
+                {% if site.notes.size > 0 %}<a href="{{ '/notes/' | relative_url }}"{% if page.url contains '/notes/' %} aria-current="page"{% endif %}>Notes</a>{% endif %}
+                <a href="{{ '/now/' | relative_url }}"{% if page.url == '/now/' %} aria-current="page"{% endif %}>Now</a>
+            </nav>
+        </header>
 
         <main>
             {{ content }}
         </main>
+
+        <footer class="site-footer">
+            {% include social-links.html %}
+        </footer>
     </div>
 </body>
 </html>

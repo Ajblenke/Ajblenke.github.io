@@ -1,0 +1,25 @@
+---
+layout: default
+---
+
+<article>
+    <header class="post-header">
+        <h1>{{ page.title }}</h1>
+        <p class="byline muted">
+            <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>{% if page.place %} &middot; {{ page.place }}{% endif %}
+        </p>
+    </header>
+
+    {% if page.image %}
+    <figure class="note-image">
+        <img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: '' }}" loading="lazy">
+        {% if page.caption %}<figcaption>{{ page.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endif %}
+
+    <div class="post-body">
+        {{ content }}
+    </div>
+
+    <p class="more"><a href="{{ '/notes/' | relative_url }}">All field notes</a></p>
+</article>

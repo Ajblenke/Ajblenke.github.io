@@ -2,9 +2,8 @@
 layout: default
 ---
 
-<header class="intro">
-    <h1>Joseph Blenke</h1>
-    <p>
+<div class="intro">
+    <p class="lede">
         I study Data Science at William &amp; Mary, concentrating in Artificial
         Intelligence, and I'm an incoming Data &amp; AI Analyst at Accenture
         Federal Services.
@@ -18,8 +17,7 @@ layout: default
         I grew up in a Foreign Service family and speak English and Arabic.
         Outside of class I play club soccer at William &amp; Mary.
     </p>
-    {% include social-links.html %}
-</header>
+</div>
 
 {% if site.posts.size > 0 %}
 <section>
@@ -27,6 +25,16 @@ layout: default
     {% assign recent = site.posts | slice: 0, 5 %}
     {% include post-list.html posts=recent %}
     {% if site.posts.size > 5 %}<p class="more"><a href="{{ '/blog/' | relative_url }}">All writing</a></p>{% endif %}
+</section>
+{% endif %}
+
+{% if site.notes.size > 0 %}
+<section>
+    <h2>Field notes</h2>
+    {% assign notes = site.notes | sort: "date" | reverse %}
+    {% assign recent_notes = notes | slice: 0, 3 %}
+    {% include note-list.html notes=recent_notes %}
+    {% if site.notes.size > 3 %}<p class="more"><a href="{{ '/notes/' | relative_url }}">All notes</a></p>{% endif %}
 </section>
 {% endif %}
 

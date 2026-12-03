@@ -1,0 +1,15 @@
+---
+layout: default
+title: Field notes
+description: Short notes on places, people, and what I notice along the way.
+---
+
+<h1 class="page-title">Field notes</h1>
+<p class="page-intro muted">Short notes on places, people, and what I notice along the way.</p>
+
+{% assign notes = site.notes | sort: "date" | reverse %}
+{% if notes.size > 0 %}
+{% include note-list.html notes=notes %}
+{% else %}
+<p class="muted">Nothing here yet.</p>
+{% endif %}
