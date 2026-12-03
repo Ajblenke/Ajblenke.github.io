@@ -1,9 +1,21 @@
 title: Joseph Blenke
 description: >-
-  Data Science student at William & Mary concentrating in Spatial Data
-  Analytics. Projects in data visualization, GIS, HPC, and AI agents.
+  Data Science student at William & Mary concentrating in Artificial
+  Intelligence, and incoming Data & AI Analyst at Accenture Federal Services.
 url: "https://ajblenke.github.io"
 baseurl: ""
+
+# Social links shown in the header. Leave a value blank to hide that link.
+author:
+  email: josephblenke@gmail.com
+  github: Ajblenke
+  linkedin: josephblenke
+  x: j_blenke
+
+# Blog posts live in _posts/ as YYYY-MM-DD-title.md and are served at /blog/title/.
+permalink: /blog/:title/
+plugins:
+  - jekyll-feed
 
 # The foreign aid project is a standalone static page; don't run it through layouts.
 # Files without front matter are copied verbatim, so no include/exclude tricks needed.

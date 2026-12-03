@@ -1,0 +1,14 @@
+---
+layout: default
+title: Writing
+---
+
+<h1 class="page-title">Writing</h1>
+
+{% if site.posts.size > 0 %}
+{% include post-list.html posts=site.posts %}
+{% else %}
+<p class="muted">Nothing here yet.</p>
+{% endif %}
+
+<p class="more"><a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>

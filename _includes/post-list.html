@@ -1,0 +1,8 @@
+<ul class="plain post-list">
+    {% for post in include.posts %}
+    <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <time class="muted" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+    </li>
+    {% endfor %}
+</ul>
