@@ -12,11 +12,12 @@
   url:
   external: false
   description: >-
-    A Palantir Foundry dashboard built at the U.S. Consulate in Frankfurt that
-    tracks 60,000+ IT service events across U.S. diplomatic missions,
-    cross referenced with temporary duty assignment records. Internal system;
-    details available on request.
-  tags: [Palantir Foundry, Data pipelines]
+    A Palantir Foundry pipeline and Workshop dashboard built at the U.S.
+    Consulate in Frankfurt. It joins 60,000+ ServiceNow tickets across U.S.
+    missions with post locations and TDY travel records, scores each post's
+    support need, and includes an AIP assistant that answers questions about
+    the data. Internal system; details available on request.
+  tags: [Palantir Foundry, AIP, Data pipelines]
 
 - name: Obsidian Daily Dashboard
   url: https://github.com/Ajblenke/obsidian-daily-dashboard

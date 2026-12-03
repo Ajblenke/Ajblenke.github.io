@@ -4,28 +4,36 @@ layout: default
 
 <header class="intro">
     <h1>Joseph Blenke</h1>
-    <p class="role">Data Science, William &amp; Mary &middot; Spatial Data Analytics</p>
+    <p class="role">Data Science, William &amp; Mary &middot; Incoming Data &amp; AI Analyst, Accenture Federal Services</p>
     {% include social-links.html %}
 </header>
 
 <section>
     <h2>About</h2>
     <p>
-        I'm a Data Science student at William &amp; Mary concentrating in
-        Spatial Data Analytics. Most of my work is with geospatial data,
-        dashboards, and data pipelines.
+        I'm a Data Science student at William &amp; Mary, concentrating in
+        Artificial Intelligence and graduating in May 2027. I'm an incoming
+        Data &amp; AI Analyst at Accenture Federal Services.
     </p>
     <p>
-        In summer 2026 I worked at the U.S. Consulate in Frankfurt, building
-        on Palantir Foundry, where I earned the Foundry Aware certification.
-        I hold an active Top Secret clearance from the U.S. Department of State.
+        I grew up in a Foreign Service family, speak English and Arabic, and
+        hold an active Top Secret clearance from the U.S. Department of State.
+        Outside of class I play club soccer at William &amp; Mary, where I
+        served as president for 2025&ndash;2026.
     </p>
-    <p>
-        I grew up in a Foreign Service family and have lived in Thailand,
-        Indonesia, Jordan, Turkey, Belgium, and Germany. Outside of class I'm
-        president of the club soccer team and fine tune local models on a
-        Jetson Orin Nano.
-    </p>
+</section>
+
+<section>
+    <h2>Experience</h2>
+    <ul class="experience">
+        {% for job in site.data.experience %}
+        <li>
+            <h3>{{ job.org }}</h3>
+            <p class="meta">{{ job.role }}{% if job.dates %} &middot; {{ job.dates }}{% endif %}</p>
+            {% if job.summary %}<p>{{ job.summary }}</p>{% endif %}
+        </li>
+        {% endfor %}
+    </ul>
 </section>
 
 <section>

@@ -1,6 +1,7 @@
 # Books on the homepage "Currently reading" list, in display order.
-# The section stays hidden while this list is empty. Add entries like:
-#
-# - title: The Book Title
-#   author: Author Name
-#   url: https://link-to-the-book   # optional
+# The section stays hidden while this list is empty. Fields: title, author, url (optional).
+- title: Evals for AI Engineers
+  author: Shreya Shankar and Hamel Husain
+
+- title: "Kant Machine: Critical Philosophy after AI"
+  author: Yuk Hui
