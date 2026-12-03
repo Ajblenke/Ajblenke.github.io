@@ -5,11 +5,7 @@ layout: default
 <header class="intro">
     <h1>Joseph Blenke</h1>
     <p class="role">Data Science, William &amp; Mary &middot; Spatial Data Analytics</p>
-    <p class="links">
-        <a href="mailto:josephblenke@gmail.com">Email</a>
-        <a href="https://github.com/Ajblenke">GitHub</a>
-        <a href="https://www.linkedin.com/in/josephblenke/">LinkedIn</a>
-    </p>
+    {% include social-links.html %}
 </header>
 
 <section>
@@ -44,6 +40,26 @@ layout: default
         {% endfor %}
     </ul>
 </section>
+
+{% if site.posts.size > 0 %}
+<section>
+    <h2>Writing</h2>
+    {% assign recent = site.posts | slice: 0, 3 %}
+    {% include post-list.html posts=recent %}
+    {% if site.posts.size > 3 %}<p><a href="{{ '/blog/' | relative_url }}">All posts</a></p>{% endif %}
+</section>
+{% endif %}
+
+{% if site.data.reading and site.data.reading.size > 0 %}
+<section>
+    <h2>Currently reading</h2>
+    <ul class="reading">
+        {% for book in site.data.reading %}
+        <li>{% if book.url %}<a href="{{ book.url }}"><cite>{{ book.title }}</cite></a>{% else %}<cite>{{ book.title }}</cite>{% endif %}{% if book.author %} <span class="muted">by {{ book.author }}</span>{% endif %}</li>
+        {% endfor %}
+    </ul>
+</section>
+{% endif %}
 
 <section>
     <h2>Contact</h2>

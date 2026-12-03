@@ -5,6 +5,18 @@ description: >-
 url: "https://ajblenke.github.io"
 baseurl: ""
 
+# Social links shown in the header. Leave a value blank to hide that link.
+author:
+  email: josephblenke@gmail.com
+  github: Ajblenke
+  linkedin: josephblenke
+  x:            # your X handle, without the @
+
+# Blog posts live in _posts/ as YYYY-MM-DD-title.md and are served at /blog/title/.
+permalink: /blog/:title/
+plugins:
+  - jekyll-feed
+
 # The foreign aid project is a standalone static page; don't run it through layouts.
 # Files without front matter are copied verbatim, so no include/exclude tricks needed.
 exclude:
