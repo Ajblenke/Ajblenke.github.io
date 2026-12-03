@@ -1,7 +1,17 @@
-# Books on the homepage "Currently reading" list, in display order.
-# The section stays hidden while this list is empty. Fields: title, author, url (optional).
-- title: Evals for AI Engineers
-  author: Shreya Shankar and Hamel Husain
+# The homepage "Reading" section. A list stays hidden while it is empty.
 
-- title: "Kant Machine: Critical Philosophy after AI"
-  author: Yuk Hui
+# Books: title, author, url (optional)
+books:
+  - title: Evals for AI Engineers
+    author: Shreya Shankar and Hamel Husain
+
+  - title: "Kant Machine: Critical Philosophy after AI"
+    author: Yuk Hui
+
+# Papers: title, authors, year, url (optional, e.g. the arXiv link)
+#
+#   - title: Attention Is All You Need
+#     authors: Vaswani et al.
+#     year: 2017
+#     url: https://arxiv.org/abs/1706.03762
+papers:

@@ -9,17 +9,14 @@
     {% feed_meta %}
 </head>
 <body>
-    <nav class="container site-nav">
-        <a href="{{ '/' | relative_url }}">Joseph Blenke</a>
-        <a href="{{ '/blog/' | relative_url }}">Writing</a>
-    </nav>
+    <div class="container">
+        {% unless page.url == "/" %}
+        <nav class="site-nav"><a href="{{ '/' | relative_url }}">&larr; Joseph Blenke</a></nav>
+        {% endunless %}
 
-    <main class="container">
-        {{ content }}
-    </main>
-
-    <footer class="container site-footer">
-        &copy; {{ site.time | date: "%Y" }} Joseph Blenke
-    </footer>
+        <main>
+            {{ content }}
+        </main>
+    </div>
 </body>
 </html>
